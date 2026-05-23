@@ -1,0 +1,6 @@
+python-telegram-bot==20.8
+SQLAlchemy==2.0.29
+aiosqlite==0.20.0
+openpyxl==3.1.2
+python-dotenv==1.0.1
+pytz==2024.1
